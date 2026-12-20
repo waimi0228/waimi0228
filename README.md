@@ -4,7 +4,7 @@
 
 
 ### Skills
-Python · Java · SQL · PyTorch · TensorFlow · scikit-learn · Hugging Face · OpenPose · Docker · Git · Linux
+Python · Java · SQL · PyTorch · TensorFlow · scikit-learn · Hugging Face · OpenPose · Git · Linux
 
 ### Projects
 - [vgg16-texture-classification](https://github.com/waimi0228/vgg16-texture-classification) — 少数サンプルでの50クラス画像分類（VGG16 転移学習 vs SVM）
